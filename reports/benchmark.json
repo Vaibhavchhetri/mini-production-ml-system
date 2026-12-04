@@ -1,0 +1,106 @@
+{
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 4
+  },
+  "api_sequential": {
+    "p50_ms": 13.043000013567507,
+    "p95_ms": 16.34819003229495,
+    "p99_ms": 42.53665303869637,
+    "mean_ms": 13.996254499303177,
+    "max_ms": 92.074699990917,
+    "requests": 1000,
+    "errors": 0
+  },
+  "api_concurrent": {
+    "p50_ms": 55.008850002195686,
+    "p95_ms": 258.68896503234276,
+    "p99_ms": 367.5411149905994,
+    "mean_ms": 87.09838560060598,
+    "max_ms": 578.7778999656439,
+    "workers": 8,
+    "requests": 1000,
+    "errors": 0,
+    "requests_per_sec": 91.5690465086298
+  },
+  "batch": {
+    "records": 42559,
+    "median_seconds": 0.33435359998838976,
+    "records_per_sec": 127287.3987343873
+  },
+  "robustness": [
+    {
+      "case": "valid payload",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "case": "missing field V7",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "case": "null value V3",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "case": "string Amount",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "case": "negative Amount",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "case": "Amount beyond sanity bound",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "case": "extreme Amount within bound",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "case": "extreme PCA value V1=1e6",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "case": "unknown field",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "case": "empty object",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "case": "malformed JSON",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "case": "NaN literal",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    }
+  ]
+}

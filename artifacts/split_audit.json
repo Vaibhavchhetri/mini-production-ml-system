@@ -1,0 +1,13 @@
+{
+  "rows_raw": 284807,
+  "duplicates_removed": 1081,
+  "train_rows": 198608,
+  "train_fraud": 366,
+  "train_fraud_rate": 0.001843,
+  "val_rows": 42559,
+  "val_fraud": 55,
+  "val_fraud_rate": 0.001292,
+  "test_rows": 42559,
+  "test_fraud": 52,
+  "test_fraud_rate": 0.001222
+}

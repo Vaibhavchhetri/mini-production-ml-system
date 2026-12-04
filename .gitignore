@@ -1,0 +1,7 @@
+# Raw data is ~150 MB; the README gives the fetch command instead.
+data/*
+!data/.gitkeep
+__pycache__/
+.venv/
+*.pyc
+.pytest_cache/
